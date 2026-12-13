@@ -7,9 +7,10 @@ interface PortfolioTileProps {
   thumbnail: string;
   video: string;
   nolink?: boolean;
+  directlink?: string;
 }
 
-const PortfolioTile = ({ id, title, thumbnail, video, nolink }: PortfolioTileProps) => {
+const PortfolioTile = ({ id, title, thumbnail, video, nolink, directlink }: PortfolioTileProps) => {
   const navigate = useNavigate();
   const videoRef = useRef<HTMLVideoElement>(null);
   const [hovered, setHovered] = useState(false);
@@ -33,9 +34,11 @@ const PortfolioTile = ({ id, title, thumbnail, video, nolink }: PortfolioTilePro
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
       onClick={() => {
-        if (!nolink) {
+         if (directlink) {
+          navigate(`/${directlink}`);
+        } else if (!nolink) {
           navigate(`/project/${id}`);
-        }
+        } 
       }}
     >
       <img

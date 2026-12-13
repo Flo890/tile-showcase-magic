@@ -8,6 +8,7 @@ interface Project {
   thumbnail: string;
   video: string;
   nolink?: boolean;
+  directlink?: string;
 }
 
 interface PortfolioData {
@@ -40,6 +41,7 @@ const Index = () => {
               thumbnail={project.thumbnail}
               video={project.video}
               nolink={project.nolink}
+              directlink={project.directlink}
             />
           ))}
         </div>

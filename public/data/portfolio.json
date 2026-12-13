@@ -61,8 +61,16 @@
       "gallery": [],
       "embed":"<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/rMkYDQGGcDQ?si=Z9RDyxoSBKUwkN6q\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
     },
-    {
+        {
       "id": "7",
+      "title": "Bikepacking Costa Rica",
+      "thumbnail": "/images/comingsoon1.png",
+      "video": "",
+      "description": "A one-month bikepacking trip through Costa Rica",
+      "gallery": []
+    },
+    {
+      "id": "8",
       "title": "",
       "thumbnail": "/images/comingsoon1.png",
       "video": "",

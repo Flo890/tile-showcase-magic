@@ -35,7 +35,7 @@ const PortfolioTile = ({ id, title, thumbnail, video, nolink, directlink }: Port
       onMouseLeave={handleMouseLeave}
       onClick={() => {
          if (directlink) {
-          navigate(`/${directlink}`);
+          window.open(directlink);
         } else if (!nolink) {
           navigate(`/project/${id}`);
         } 
